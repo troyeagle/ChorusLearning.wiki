@@ -37,4 +37,4 @@
 - 搜索关键词 musescore downloader，根据指示获取代码
 - 重新访问 Musescore 网站相应曲谱页面，会发现下载按钮变了
 - 获取曲谱的源文件，而不是 pdf
-- 下载 MuseScore 软件，用于编辑曲谱，排版发布。
+- 下载 MuseScore 软件，用于编辑曲谱，排版导出。
